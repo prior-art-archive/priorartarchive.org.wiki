@@ -6,9 +6,9 @@ For now, just a single-page wiki with a section for each subject.
 **Documentation**: 
 * Elastic and cloud configs -- To exchange this week.
 * Cisco services and tools still in use:  
-* * Kafka users and queues are still live [what visibility do we have into this?]
-* * Parser (jar, as lambda trigger): rewriting queries from PTO format to Elastic format 
+> * Kafka users and queues are still live [what visibility do we have into this?]
+> * Parser (jar, as lambda trigger): rewriting queries from PTO format to Elastic format 
 * Sitemap: includes company name, upload date, source path.  [we could remove extra fields?] 
 * Search special characters: cpc schema-field needs to be updated. Searches aren't displaying [likely on parse]
 * New PTO request: a) needs a github issue; is a change to the parser.
-* * Need to review parser changes on dev.
+> * Need to review parser changes on dev.
