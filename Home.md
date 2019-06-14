@@ -11,3 +11,8 @@ For now, just a single-page wiki with a section for each subject.
 * Sitemap: includes company name, upload date, source path.  [we could remove extra fields?] 
 * Search special characters: cpc schema-field needs to be updated. Searches aren't displaying [likely on parse]
 * New PTO request: a) needs a github issue; is a change to the parser.  b) Need to review parser changes on dev.
+* New Elastic version (for dev): 6.0
+
+** Migration **:
+* Approach this month 1) Update dev, 2) Test it while developing migration scripts 
+* Maintain old and new search interfaces [w/ old and new elastics]
