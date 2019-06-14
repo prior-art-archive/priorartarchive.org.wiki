@@ -13,6 +13,6 @@ For now, just a single-page wiki with a section for each subject.
 * New PTO request: a) needs a github issue; is a change to the parser.  b) Need to review parser changes on dev.
 * New Elastic version (for dev): 6.0
 
-** Migration **:
+**Migration**:
 * Approach this month 1) Update dev, 2) Test it while developing migration scripts 
 * Maintain old and new search interfaces [w/ old and new elastics]
