@@ -11,7 +11,8 @@ For now, just a single-page wiki with a section for each subject.
 * Sitemap: includes company name, upload date, source path.  [we could remove extra fields?] 
 * Search special characters: cpc schema-field needs to be updated. Searches aren't displaying [likely on parse]
 * New PTO request: a) needs a github issue; is a change to the parser.  b) Need to review parser changes on dev.
-* New Elastic version (for dev): 6.x (confirm exactly).   
+* New Elastic version (for dev): 6.5.5 + 6.6.1  [can these be unified?]
+* ''Old Elastic version:  5.6.10''   [elastic still supports 5.6.16, which should be compatible re: the all flag]
 
 **Migration**:
 * Parser and other updates ~on June 29.
