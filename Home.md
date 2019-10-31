@@ -1,5 +1,8 @@
-This is the Prior Art Archive github wiki -- a collection of notes and project pages.  
-For now, just a single-page wiki with a section for each subject.
+This is the Prior Art Archive github wiki -- currently a single-page wiki with a section for each subject.
+
+# Open challenges
+**Getting blocking bugs or challenges into issues** 
+* Disentangle v1, unify accounts.
 
 # Notes
 ## Meeting 6/19
