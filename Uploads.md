@@ -1,0 +1,1 @@
+The upload, file-ingestion, and indexing pipeline is the central workflow of the Archive.
