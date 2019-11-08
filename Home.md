@@ -1,8 +1,9 @@
 This is the Prior Art Archive github wiki -- currently a single-page wiki with a section for each subject.
 
 # Open discussions
-* Disentangle versions, unify accounts, clarify cost mins. 
-* Summarize open crits each day + sort w/ assigned parties. Reduce cycles to 1d, blocking cycles to 0.5
+* Disentangle versions, unify accounts, clarify and reduce [maintenance costs](upkeep). 
+* Summarize [open crits](critical path) each ~day + sort w/ assigned parties. Reduce cycles to 1d, blocking cycles to 0.5
+* Clean up + document the upload/catch/review cycle for [uploading new files](uploads).
 
 # Notes
 ## Meeting 6/19
