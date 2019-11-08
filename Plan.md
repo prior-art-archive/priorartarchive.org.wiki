@@ -15,7 +15,11 @@ The Archive is a website that archives public prior art: anyone can create an ac
 # Updating the plan + future changes
 Any changes to the plan of record will update the first section above.
 
-In November '19 there have been discussions about separating ingestion from search, and standing up a set of APIs that are lightweight to maintain, independent of {elastic + search front-end} which may continue to cost >$1k/mo per instance + developent maintenance.  
+## Streamlining discussion, November '19
+In November we worked through current cloud services & turned off those in only sporadic use. There were discussions about streamlining remaining services in two ways: 
+* Defining a test framework that only requires an independent dev setup for short periods of time
+* Separating ingestion from search, and standing up a set of APIs for ingestion that are lightweight to maintain
+* Clarifying the upkeep costs of {elastic + FTP + search front-end} which may continue to be >$1k/mo per instance 
 
-Components might include file ingestion; authentication; sitemap + classification workflow; underlay indexing; elastic indexing + postgres updating; viewing uploaded files + their metadata; simple keywoard searches; uspto query parser for complex + adjacency searches; and an upload interface.
+Separable components might include file ingestion; authentication; sitemap + classification workflow; underlay indexing; elastic indexing + postgres updating; viewing uploaded files + their metadata; simple keywoard searches; uspto query parser for complex + adjacency searches; and an upload interface.
 
