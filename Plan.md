@@ -2,7 +2,7 @@
 
 The Archive is a website that archives public prior art: anyone can create an account, upload a file, and have it discoverable on PriorArtArchive.org and indexed by Google Patents.
 
-## Currently plan: PAA site and services (October 2019)
+## Current plan: PAA site and services (October 2019)
 * Accounts: a persistent username+password for a combined web + FTP accounts. The web account captures basic profile information, including the public name of your organization.
 * FTP upload: an FTP service that you can connect to w/ your account and post files to, for addition to the archive
 * File ingestion and indexing: Files added to the archive are tagged (w/ automatically extracted metadata), categorized, and indexed in two places: a PAA-specific elastic search, and Google Patents.  
