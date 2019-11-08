@@ -10,16 +10,17 @@ The Archive is a website that archives public prior art: anyone can create an ac
 
 ## Associated services 
 * Underlay service: Files are stored on IPFS.  Their upload is timestamped, and metadata is associated with them, in UL messages likewise memorialized on IPFS, and pinned to a [UL] IPFS cluster. (we have not articulated this as a commitment over time, but a Mainline cluster might make this an option in the future)
-* 
+
 
 # Updating the plan + future changes
-Any changes to the plan of record will update the first section above.
+Changes to the plan of record should update the first section above.  Discussions about future changes will be noted here before being applied.
 
 ## Streamlining discussion, November '19
-In November we worked through current cloud services & turned off those in only sporadic use. There were discussions about streamlining remaining services in two ways: 
+In November we worked through current cloud services & turned off those in only sporadic use. There were discussions about streamlining remaining services in a few ways: 
 * Defining a test framework that only requires an independent dev setup for short periods of time
 * Separating ingestion from search, and standing up a set of APIs for ingestion that are lightweight to maintain
 * Clarifying the upkeep costs of {elastic + FTP + search front-end} which may continue to be >$1k/mo per instance 
+* Identifying optional features that can be turned off or replaced as needed to simplify the archiving process.
 
 Separable components might include file ingestion; authentication; sitemap + classification workflow; underlay indexing; elastic indexing + postgres updating; viewing uploaded files + their metadata; simple keywoard searches; uspto query parser for complex + adjacency searches; and an upload interface.
 
