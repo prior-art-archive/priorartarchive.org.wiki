@@ -16,19 +16,19 @@ As of October 19, roughly 20h
 Responding to email inquiries:  ~5 h   
 Analyzing new uploads:  ~15 h across devs + uploaders (resolved w/ better inspectors for all)    
  
-### Other: Partner services, administration
+### Other: Partner services, administration  
 Checking on Google's CPC indexing:  ~1h?  
 Updating docs, documenting usage, stats summaries:  ~5h? 
 ===
 
-## Support
+## Support  
 Current members: roughly 1/2 FTE last year
 
 To explore: AWS credits? 
 
 There is some support for cloud costs, O(10k/y) via [I3](http://iii.pubpub.org). 
 
-## Components
+## Components  
 _from the 2020 [Baseline Spec](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications)_:
 
 Identity / Account API
