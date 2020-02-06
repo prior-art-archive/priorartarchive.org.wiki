@@ -1,7 +1,7 @@
-This is the Prior Art Archive github wiki.
+Welcome to the Prior Art Archive github wiki.
 * [2019 plans](https://github.com/prior-art-archive/priorartarchive.org/wiki/Plan)
-* [Baseline Functional Spec for 2020](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications) w/ updated block diagram
-* Estimates of [upkeep](https://github.com/prior-art-archive/priorartarchive.org/wiki/Upkeep)
+* [Baseline Spec for 2020](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications) w/ updated block diagram
+* Estimates of [upkeep](https://github.com/prior-art-archive/priorartarchive.org/wiki/Upkeep) 
 
 # Open discussions
 * Disentangle versions, unify accounts, clarify and reduce [maintenance costs](Upkeep). 
