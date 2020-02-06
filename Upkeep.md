@@ -19,3 +19,43 @@ Analyzing new uploads:  ~15 h across devs + uploaders (resolved w/ better inspec
 ### Other: Partner services, administration
 Checking on Google's CPC indexing:  ~1h?  
 Updating docs, documenting usage, stats summaries:  ~5h? 
+===
+
+## Support
+Current members: roughly 1/2 FTE last year
+
+To explore: AWS credits? 
+
+There is some support for cloud costs, O(10k/y) via [I3](http://iii.pubpub.org). 
+
+## Components
+
+Identity / Account API
+
+File upload API
+
+File de-duplication
+
+Metadata extraction
+
+Bulk upload
+
+Web upload interface
+
+Upload status / review interface
+
+Centralized logging
+
+Centralized monitoring / alerts
+
+Upload archival
+
+CPC decoration
+
+Upload indexing (primary)
+
+Search interface (primary)
+
+USPTO query parsing
+
+Upload indexing (third party)
