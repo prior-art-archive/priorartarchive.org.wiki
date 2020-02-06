@@ -29,6 +29,7 @@ To explore: AWS credits?
 There is some support for cloud costs, O(10k/y) via [I3](http://iii.pubpub.org). 
 
 ## Components
+_from the 2020 [Baseline Spec](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications)_:
 
 Identity / Account API
 
