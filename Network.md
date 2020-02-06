@@ -7,6 +7,5 @@ Major **current users**, in loose priority order: 
 
 Recent **new members**: Mozilla looking at sharing MDN documents; Xerox updated their workflow
 
-Recent advisor **interest**: Iron Mountain, Ilya @ Webrecorder
-
-Steering **committee **meeting: plan for Q1 
+Steering **committee** meeting: plan for late Feb.  
+Recent advisor interest: Iron Mountain, Ilya @ Webrecorder
