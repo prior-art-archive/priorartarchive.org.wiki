@@ -9,7 +9,10 @@ This is the Prior Art Archive github wiki.
 * Clean up + document the upload/catch/review cycle for [uploading new files](Uploads).
 
 # Notes
-## 
+## Functional Spec 01/20
+The current setup is working for current members and users.   
+ 
+Dan detailed a [Baseline Functional Spec](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications) for refactoring this into something with a core that can be maintained fur under $200/mo, with the website as a more expensive service running on top of it.  
 
 ## Meeting 11/19
 * Clean up workflow
