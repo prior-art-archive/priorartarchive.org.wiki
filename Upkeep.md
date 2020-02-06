@@ -23,14 +23,14 @@ Updating docs, documenting usage, stats summaries:  ~5h?
 
 
 ## Support  
-Current members: roughly 1/2 FTE last year
+General support -- Current members provided roughly 1/2 FTE last year.  
+5 willing contributors at the ~5k/y level.
 
-To explore: AWS credits? 
-
-There is some support for cloud costs, O(10k/y) via [I3](http://iii.pubpub.org). 
+Cloud support -- Exploring AWS credits.  
+There is some support for O($10k) of cloud costs via [I3](http://iii.pubpub.org). 
 
 ## Components  
-_from the 2020 [Baseline Spec](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications)_:
+_from the 2020 [Baseline Spec](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications)_: these are waiting on rough costs and timelines.
 
 Identity / Account API
 
