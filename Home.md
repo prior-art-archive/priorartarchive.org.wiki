@@ -1,4 +1,6 @@
-This is the Prior Art Archive github wiki -- currently a single-page wiki with a section for each subject.
+This is the Prior Art Archive github wiki.
+* [2019 plans](https://github.com/prior-art-archive/priorartarchive.org/wiki/Plan)
+* [Baseline Functional Spec for 2020](https://github.com/prior-art-archive/overview/wiki/Baseline-Functional-Specifications) w/ updated block diagram
 
 # Open discussions
 * Disentangle versions, unify accounts, clarify and reduce [maintenance costs](Upkeep). 
@@ -6,6 +8,13 @@ This is the Prior Art Archive github wiki -- currently a single-page wiki with a
 * Clean up + document the upload/catch/review cycle for [uploading new files](Uploads).
 
 # Notes
+## 
+
+## Meeting 12/19
+* Clean up workflow
+* Initial update of block diagram (for future plan) -- update further w/ comments
+* Review and reduce costs
+
 ## Meeting 6/19
 **Documentation**: 
 * Elastic and cloud configs -- To exchange this week.
