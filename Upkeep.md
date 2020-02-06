@@ -17,9 +17,10 @@ Responding to email inquiries:  ~5 h
 Analyzing new uploads:  ~15 h across devs + uploaders (resolved w/ better inspectors for all)    
  
 ### Other: Partner services, administration  
+
 Checking on Google's CPC indexing:  ~1h?  
 Updating docs, documenting usage, stats summaries:  ~5h? 
-===
+
 
 ## Support  
 Current members: roughly 1/2 FTE last year
