@@ -12,11 +12,11 @@ Recent advisor interest: Iron Mountain, Ilya @ Webrecorder
 
 # Other sources
 ## Disclosure catalogs
-* IBM disclosure bulletin - starting in the 60s
+* IBM disclosure bulletin - starting in the 60s [Patents + Pizza / SDN]
 * successor started in the 80s? maybe IEEE
 
 Check w Cliff Lynch; Steven Boyer (chem, w/ Ian's group); Roger Summit who worked on Dialogue (aero);
-Charlie Bourne (1-2 vols on search systems); someone from / ERS / Lexis
+Charlie Bourne (1-2 vols on search systems); someone from / ERS / Lexis.  
 
 ## Physical: paper, audio, film
 * Josh Duberman: ~500 reams of docs, many iterations of each doc.
@@ -24,3 +24,6 @@ Charlie Bourne (1-2 vols on search systems); someone from / ERS / Lexis
   * Largely training materials (how to search X using Y systems).  History of Science archive?  
 
 ## Digital: manuals via Iron M. pipeline
+
+## Journals
+* _Online_, _Online Searcher_, _Searcher_ -- check for availability and digitization  [Trade journals]
